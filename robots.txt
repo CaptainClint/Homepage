@@ -1,5 +1,5 @@
 User-agent: *
-Disallow: /AURA/
+Disallow: /AURA
 
 User-agent: GPTBot
 Disallow: /
