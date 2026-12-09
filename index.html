@@ -161,6 +161,10 @@
     .modal-box h2 { color: var(--text-primary); margin-bottom: 1rem; font-weight: 300; }
     .modal-box p, .modal-box li { color: var(--text-muted); font-size: 0.82rem; line-height: 1.8; margin-bottom: 0.6rem; }
     .modal-box h3 { color: var(--accent-green); font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; margin: 1.2rem 0 0.4rem; }
+    /* Legal texts: German in DOM, English parallel block, toggled by <html lang> */
+    [data-legal-lang="en"] { display: none; }
+    html[lang="en"] [data-legal-lang="de"] { display: none; }
+    html[lang="en"] [data-legal-lang="en"] { display: block; }
 
     /* ── Navigation ── */
     #nav {
@@ -1712,6 +1716,7 @@
     <button class="modal-close" onclick="closeModal('impressum')">&times;</button>
     <h2 data-i18n="impressum.title">Impressum</h2>
 
+    <div data-legal-lang="de">
     <h3>Angaben gemäß § 5 TMG</h3>
     <p>Christian Schulz<br>Patentanwalt<br>Heinrich-Knote-Straße 7a<br>82343 Pöcking</p>
 
@@ -1737,6 +1742,37 @@
 
     <h3>Verbraucherschlichtung</h3>
     <p>Ich bin nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+    </div>
+
+    <div data-legal-lang="en">
+    <h3>Information pursuant to Section 5 TMG (German Telemedia Act)</h3>
+    <p>Christian Schulz<br>Patentanwalt (German Patent Attorney)<br>Heinrich-Knote-Straße 7a<br>82343 Pöcking, Germany</p>
+
+    <h3>Contact</h3>
+    <p>E-mail: <a href="mailto:info@schulz-patent.de" style="color:var(--accent-green)">info@schulz-patent.de</a></p>
+
+    <h3>Professional title and professional regulations</h3>
+    <p>Professional title: Patentanwalt (German Patent Attorney), conferred in the Federal Republic of Germany<br>
+    Competent chamber: Patentanwaltskammer, Tal 29, 80331 München, Germany<br>
+    Professional regulations: Patentanwaltsordnung (PAO, German Patent Attorney Code), available at <a href="https://www.patentanwaltskammer.de" target="_blank" rel="noopener" style="color:var(--accent-green)">www.patentanwaltskammer.de</a></p>
+
+    <h3>Liability for content</h3>
+    <p>The contents of this website were compiled with the greatest care. However, no warranty is given for the accuracy, completeness and currency of the contents. As a service provider, I am responsible for my own content on these pages under the general laws pursuant to Section 7(1) TMG. Pursuant to Sections 8 to 10 TMG, however, I am not obliged as a service provider to monitor transmitted or stored third-party information or to investigate circumstances that indicate unlawful activity.</p>
+
+    <h3>Liability for links</h3>
+    <p>This website contains links to external third-party websites over whose contents I have no influence. For that reason I cannot assume any warranty for such third-party contents. The respective provider or operator of the pages is always responsible for the contents of the linked pages. The linked pages were checked for possible legal infringements at the time of linking. Unlawful contents were not discernible at the time of linking. Should I become aware of any legal infringements, I will remove such links without delay.</p>
+
+    <h3>Copyright</h3>
+    <p>The contents and works created by the site operator on these pages are subject to German copyright law. Reproduction, editing, distribution and any kind of exploitation beyond the limits of copyright law require the written consent of the respective author or creator. Downloads and copies of this page are permitted for private, non-commercial use only.</p>
+
+    <h3>Online dispute resolution</h3>
+    <p>The European Commission provides a platform for online dispute resolution (ODR): <a href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener" style="color:var(--accent-green)">ec.europa.eu/consumers/odr</a>. You will find my e-mail address above in the Legal Notice.</p>
+
+    <h3>Consumer dispute resolution</h3>
+    <p>I am neither willing nor obliged to participate in dispute resolution proceedings before a consumer arbitration board (Verbraucherschlichtungsstelle).</p>
+
+    <p style="margin-top:1.5rem;font-size:0.72rem;color:var(--text-muted);">This is a courtesy translation. In case of discrepancies, the German version prevails.</p>
+    </div>
   </div>
 </div>
 
@@ -1746,6 +1782,7 @@
     <button class="modal-close" onclick="closeModal('datenschutz')">&times;</button>
     <h2 data-i18n="privacy.title">Datenschutzerklärung</h2>
 
+    <div data-legal-lang="de">
     <h3>1. Verantwortlicher</h3>
     <p>Christian Schulz<br>Heinrich-Knote-Straße 7a, 82343 Pöcking<br>E-Mail: info@schulz-patent.de</p>
 
@@ -1793,6 +1830,58 @@
     <p>Dieses Angebot richtet sich nicht an Kinder unter 18 Jahren. Personen unter 18 Jahren sollten ohne Zustimmung ihrer Erziehungsberechtigten keine personenbezogenen Daten übermitteln.</p>
 
     <p style="margin-top:1.5rem;font-size:0.72rem;color:var(--text-muted);">Stand: Dezember 2026</p>
+    </div>
+
+    <div data-legal-lang="en">
+    <h3>1. Controller</h3>
+    <p>Christian Schulz<br>Heinrich-Knote-Straße 7a, 82343 Pöcking, Germany<br>E-mail: info@schulz-patent.de</p>
+
+    <h3>2. General information on data processing</h3>
+    <p>This website processes personal data only to the extent technically necessary or on the basis of your express consent. Depending on the processing operation, the legal basis is Art. 6(1)(a) GDPR (consent), (b) (performance of a contract), (c) (legal obligation) or (f) GDPR (legitimate interests).</p>
+
+    <h3>3. Hosting and delivery (GitHub Pages, Cloudflare)</h3>
+    <p>This website is hosted via GitHub Pages (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). When the website is accessed, server log data is automatically transmitted by the browser, including IP address, date and time of access, pages accessed, browser type and operating system. This data is processed by GitHub for security and operational purposes. The legal basis is Art. 6(1)(f) GDPR. Further information: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener" style="color:var(--accent-green)">GitHub Privacy Statement</a>.</p>
+
+    <p>Upstream of the delivery is a content delivery network of Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, USA. All data traffic between your device and this website is routed via Cloudflare servers. In doing so, Cloudflare processes in particular your IP address, information about the browser and operating system you use, the address accessed, the date and time of access and the volume of data transferred. This processing is technically necessary in order for the page to be delivered.</p>
+
+    <p>For the „AURA" area of this website we have additionally set up a rate limit on requests as well as an automated check. These are intended to prevent the systematic extraction of the collection of decisions provided there. In this context, it is evaluated how many requests are received from the same IP address within a short period of time.</p>
+
+    <p>The legal basis is Art. 6(1)(f) GDPR. Our legitimate interest lies in the secure, stable and swift provision of this website as well as in warding off automated access aimed at the wholesale appropriation of the content we have created. A data processing agreement pursuant to Art. 28 GDPR is in place with Cloudflare. A transfer to the United States takes place; it is based on the European Commission's standard contractual clauses as well as on the certification of Cloudflare, Inc. under the EU-U.S. Data Privacy Framework. Further information: <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener" style="color:var(--accent-green)">Cloudflare Privacy Policy</a>.</p>
+
+    <h3>4. Cookies and consent management</h3>
+    <p>This website uses its own cookie consent system. When you visit the website, a cookie banner is displayed. Your decision (accept or reject) is stored in your browser's local storage so that the banner does not appear again on subsequent visits. No personal data is transmitted to third parties in this process. The legal basis is Art. 6(1)(f) GDPR (legitimate interest in operating the website in compliance with data protection law). You may withdraw your consent at any time by deleting your browser's local storage.</p>
+
+    <p>In addition, Cloudflare uses technically necessary cookies. The cookie __cf_bm serves to distinguish between human visitors and automated access and is deleted after 30 minutes. If you have passed a security check, the cookie cf_clearance is set so that the check does not appear again on every page view. Consent is not required for this, as these cookies are strictly necessary for the service you have requested (Section 25(2) no. 2 TDDDG).</p>
+
+    <h3>5. Google Analytics</h3>
+    <p>This website uses Google Analytics, a web analytics service of Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. Google Analytics is only activated if you have consented to the use of cookies. Cookies are used which enable an analysis of the use of the website. The information generated is generally transferred to a Google server in the USA and stored there. IP anonymisation is activated, so that your IP address is truncated within the European Union prior to transmission. The legal basis is Art. 6(1)(a) GDPR (consent). You may withdraw your consent at any time by rejecting cookies. Further information: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener" style="color:var(--accent-green)">Google Privacy Policy</a>.</p>
+
+    <h3>6. Embedded YouTube videos</h3>
+    <p>In the „Headnotes" area of this website, videos from YouTube (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland) are embedded. When a page with an embedded YouTube video is loaded, your browser establishes a connection to Google's servers. In doing so, Google may record your IP address as well as further technical data, even if you do not play the video. Google may link this information to your Google account if you are logged in. The legal basis is Art. 6(1)(f) GDPR (legitimate interest in including informative video content). Further information: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener" style="color:var(--accent-green)">Google Privacy Policy</a>.</p>
+
+    <h3>7. Contact form</h3>
+    <p>If you use the contact form, your details (name, e-mail address, message) are stored in order to process your enquiry. Transmission takes place via the service Formspree (Formspree Inc., 612 W. Main Street, Suite 2, Madison, WI 53703, USA). The legal basis is Art. 6(1)(b) GDPR (pre-contractual measures) or (f) GDPR. Formspree's privacy policy is available at: <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener" style="color:var(--accent-green)">formspree.io/legal/privacy-policy</a>. The transmitted data is deleted as soon as it is no longer required for processing your enquiry. The form is submitted directly to Formspree and is not routed via the content delivery network referred to in section 3.</p>
+
+    <h3>8. Rights of the data subject</h3>
+    <p>You have the following rights:</p>
+    <p><strong>Access (Art. 15 GDPR):</strong> You may request information about the data stored concerning you, its origin, its recipients and the purpose of the processing.</p>
+    <p><strong>Rectification (Art. 16 GDPR):</strong> You may request the immediate rectification of inaccurate data or the completion of incomplete data.</p>
+    <p><strong>Erasure (Art. 17 GDPR):</strong> You may request the erasure of your data, provided that no statutory retention obligations stand in the way.</p>
+    <p><strong>Restriction of processing (Art. 18 GDPR):</strong> Under certain conditions you may request that the processing of your data be restricted.</p>
+    <p><strong>Data portability (Art. 20 GDPR):</strong> You may request to receive your data in a structured, machine-readable format.</p>
+    <p><strong>Objection (Art. 21 GDPR):</strong> You may object at any time to the processing of your data on the basis of Art. 6(1)(f) GDPR.</p>
+    <p><strong>Withdrawal of consent (Art. 7(3) GDPR):</strong> You may withdraw consent you have given at any time with effect for the future.</p>
+    <p>To exercise your rights, please contact: <a href="mailto:info@schulz-patent.de" style="color:var(--accent-green)">info@schulz-patent.de</a></p>
+
+    <h3>9. Right to lodge a complaint with the supervisory authority</h3>
+    <p>You have the right to lodge a complaint with a data protection supervisory authority about the processing of your personal data. The competent supervisory authority for Bavaria is the Bayerisches Landesamt für Datenschutzaufsicht (BayLDA, Bavarian Data Protection Supervisory Authority), Promenade 18, 91522 Ansbach, <a href="https://www.lda.bayern.de" target="_blank" rel="noopener" style="color:var(--accent-green)">www.lda.bayern.de</a>.</p>
+
+    <h3>10. Children</h3>
+    <p>This offering is not directed at children under the age of 18. Persons under the age of 18 should not transmit any personal data without the consent of their legal guardians.</p>
+
+    <p style="margin-top:1.5rem;font-size:0.72rem;color:var(--text-muted);">Last updated: December 2026</p>
+    <p style="font-size:0.72rem;color:var(--text-muted);">This is a courtesy translation. In case of discrepancies, the German version prevails.</p>
+    </div>
   </div>
 </div>
 
